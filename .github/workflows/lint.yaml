@@ -30,7 +30,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Python
-        uses: chainguard-actions/actions-setup-python@fc62975567c9ddb597cf7c24edf7fd51d0187b79 # v6.3.0
+        uses: chainguard-actions/actions-setup-python@6cc1380928ec6439b4b72b54f4316762bb343b76 # v6.3.0
         with:
           python-version: ${{ env.PYTHON_VERSION }}
 
